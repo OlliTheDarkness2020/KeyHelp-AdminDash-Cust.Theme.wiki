@@ -1,1 +1,1 @@
-Welcome to the KeyHelp-AdminDash-Cust.Theme wiki!
+# Willkommen im KeyHelp Admin Custom Dash Wiki
