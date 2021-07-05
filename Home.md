@@ -2,7 +2,7 @@
 
 ### Inhalt:
 
-Willkommen
+[Willkommen](https://github.com/OlliTheDarkness2020/KeyHelp-AdminDash-Cust.Theme/wiki)
 
 [Installation](https://github.com/OlliTheDarkness2020/KeyHelp-AdminDash-Cust.Theme/wiki/Installation)
 
