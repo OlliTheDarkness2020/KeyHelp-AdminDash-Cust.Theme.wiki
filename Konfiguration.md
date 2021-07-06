@@ -1,10 +1,17 @@
 Die Konfiguration erfolgt über die im Theme vorhandene setting.php.
 
-`	$block_teamspeak 	= 'true';		// TeamSpeak Status
-	$block_smart	 	= 'true';		// S.M.A.R.T Status - NUR BEI ROOT- NICHT BEI VSERVERN MÖGLICH
-	$block_raid	 	= 'true';		// RAID Status - NUR BEI ROOT- NICHT BEI VSERVERN MÖGLICH
-	$block_diskspace	= 'true';		// Speicherplatz Status
-	$block_temperatur	= 'true';		// Temperatur Status - NUR BEI ROOT- NICHT BEI VSERVERN MÖGLICH
+/*	Custom Block Anzeige Aktivierung (true) / Deaktivierung (false) */	
+
+
+$block_teamspeak 	= 'true';
+
+$block_smart	 	= 'true';
+
+$block_raid	 	= 'true';
+
+$block_diskspace	= 'true';
+
+$block_temperatur	= 'true';
 
 /*	KeyHelp Block Anzeige Aktivierung (true) / Deaktivierung (false) */
 
@@ -29,4 +36,4 @@ Die Konfiguration erfolgt über die im Theme vorhandene setting.php.
 
 /*	>>TeamSpeak3 Konfiguration<<	*/
 
-  $diskspace	= array('/' , '/tmp' , '/dev/sda1');`
+  $diskspace	= array('/' , '/tmp' , '/dev/sda1');
