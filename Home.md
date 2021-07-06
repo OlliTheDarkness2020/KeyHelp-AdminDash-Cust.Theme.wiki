@@ -8,6 +8,6 @@
 
 [Konfiguration](https://github.com/OlliTheDarkness2020/KeyHelp-AdminDash-Cust.Theme/wiki/Konfiguration)
 
-Update
+[Update](https://github.com/OlliTheDarkness2020/KeyHelp-AdminDash-Cust.Theme/wiki/Update)
 
-Deinstallation
+[Deinstallation](https://github.com/OlliTheDarkness2020/KeyHelp-AdminDash-Cust.Theme/wiki/Deinstallation)
